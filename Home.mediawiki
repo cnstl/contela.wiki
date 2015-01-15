@@ -1,0 +1,16 @@
+=Hi there.=
+
+We're making a content management system for the lovers of creative freedom – so we're not imposing a framework burden or telling you which Content Editing software to choose. Here you'll find documentation for the project. Unleash your coding and mashing powers and have fun!
+
+== Get started ==
+[[Installation]]
+
+== Development ==
+
+=== How to make a new module ===
+[[Create Module]]
+
+=== Light MVC basics ===
+[[_Controller]]
+[[_Model]]
+[[_View]]
