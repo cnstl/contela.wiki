@@ -11,6 +11,6 @@ We're making a content management system for the lovers of creative freedom – 
 [[Create Module]]
 
 === Light MVC basics ===
-[[_Controller]]
-[[_Model]]
-[[_View]]
+* [[_Controller]]
+* [[_Model]]
+* [[_View]]
